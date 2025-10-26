@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.0.6, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1920 1080" style="enable-background:new 0 0 1920 1080;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:#BBCF32;}
+	.st2{fill:#FFFFFF;}
+</style>
+<g id="Layer_2">
+</g>
+<g id="Layer_1">
+	
+		<radialGradient id="SVGID_1_" cx="960" cy="540" r="778.8453" fx="722.2397" fy="212.7549" gradientTransform="matrix(1 0 0 1.3142 0 -169.6782)" gradientUnits="userSpaceOnUse">
+		<stop  offset="0" style="stop-color:#EF4352"/>
+		<stop  offset="0.2838" style="stop-color:#ED4351"/>
+		<stop  offset="0.386" style="stop-color:#E8404D"/>
+		<stop  offset="0.4588" style="stop-color:#E03B47"/>
+		<stop  offset="0.5178" style="stop-color:#D8353D"/>
+		<stop  offset="0.5682" style="stop-color:#CE2C32"/>
+		<stop  offset="0.6121" style="stop-color:#C22327"/>
+		<stop  offset="0.621" style="stop-color:#BF2026"/>
+	</radialGradient>
+	<rect class="st0" width="1920" height="1080"/>
+	<g>
+		<circle class="st1" cx="823.24" cy="476.46" r="269.66"/>
+		<g>
+			<circle class="st2" cx="729.96" cy="440.7" r="79.8"/>
+			<circle cx="749.49" cy="472.3" r="30.27"/>
+		</g>
+		<g>
+			<circle class="st2" cx="960.1" cy="440.7" r="79.8"/>
+			<circle cx="940.57" cy="472.3" r="30.27"/>
+		</g>
+		<circle cx="846.67" cy="621.68" r="61.91"/>
+	</g>
+	<g>
+	</g>
+	<g>
+	</g>
+	<g>
+	</g>
+	<g>
+	</g>
+	<g>
+	</g>
+	<g>
+	</g>
+</g>
+</svg>
